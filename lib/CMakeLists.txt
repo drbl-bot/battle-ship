@@ -1,0 +1,1 @@
+add_library(library file_job.cpp game.cpp ship_job.cpp strategy.cpp)
